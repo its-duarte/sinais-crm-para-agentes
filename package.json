@@ -1,0 +1,9 @@
+{
+  "name": "sinais-crm-para-agentes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "description": "Custom Code que calcula sinais de clientes no CRM antes de um agente de IA consultá-los",
+  "scripts": { "test": "node --test tests/*.test.js", "demo": "node exemplos/demo.js" },
+  "engines": { "node": ">=20" }
+}
